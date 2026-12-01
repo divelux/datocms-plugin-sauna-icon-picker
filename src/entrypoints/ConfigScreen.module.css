@@ -1,0 +1,12 @@
+.strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-m);
+  margin: var(--spacing-l) 0;
+  color: var(--color--ink);
+}
+
+.muted {
+  color: var(--color--ink-muted);
+  font-size: var(--font-size-xs);
+}

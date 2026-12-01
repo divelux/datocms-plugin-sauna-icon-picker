@@ -1,0 +1,65 @@
+{
+  "name": "datocms-plugin-sauna-icon-picker",
+  "description": "Pick an icon from the free Sauna & Banya icon set (36 SVG line icons) in a DatoCMS string or JSON field, with search by name and tag.",
+  "homepage": "https://diveluxsaunahat.com/pages/sauna-tools",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/divelux/datocms-plugin-sauna-icon-picker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/divelux/datocms-plugin-sauna-icon-picker/issues"
+  },
+  "private": false,
+  "version": "1.0.0",
+  "author": "DIVELUX",
+  "license": "(MIT AND CC-BY-4.0)",
+  "type": "module",
+  "keywords": [
+    "datocms-plugin",
+    "datocms",
+    "field-extension",
+    "icon-picker",
+    "icons",
+    "svg-icons",
+    "sauna",
+    "spa"
+  ],
+  "datoCmsPlugin": {
+    "title": "Sauna Icon Picker",
+    "coverImage": "docs/cover-1200x800.png",
+    "previewImage": "docs/preview.png",
+    "entryPoint": "dist/index.html",
+    "permissions": []
+  },
+  "files": [
+    "dist",
+    "docs/cover-1200x800.png",
+    "docs/preview.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "icons": "node scripts/icons.mjs",
+    "dev": "vite",
+    "build": "node scripts/icons.mjs && tsc -b && vite build",
+    "test": "vitest run && node test/package-check.mjs",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "dependencies": {
+    "datocms-plugin-sdk": "^2.5.0",
+    "datocms-react-ui": "^2.5.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "happy-dom": "^20.0.0",
+    "sauna-icons": "1.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.1",
+    "vitest": "^2.1.9"
+  }
+}
