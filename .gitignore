@@ -27,3 +27,4 @@ dist-ssr
 .preview-build
 preview/cover/*.ttf
 LISTING.md
+*.tsbuildinfo
